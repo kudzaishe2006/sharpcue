@@ -24,13 +24,15 @@
 
 See [Product Design Direction](PRODUCT-DESIGN.md). This records the starting visual system and interaction rules before UI implementation.
 
-### 2. Repository foundation and setup docs — NEXT
+### 2. Repository foundation and setup docs — DONE
 
-- Scaffold Next.js App Router, strict TypeScript, Tailwind CSS, and shadcn/ui foundations.
-- Add Supabase client/server setup and `.env.example` without secrets.
-- Document local setup, migrations, and development seed steps.
+- Scaffold Next.js App Router with strict TypeScript, Tailwind CSS v4, ESLint, and shadcn/ui configuration.
+- Add Supabase browser/server client factories using the publishable key and cookie-based SSR client.
+- Add `.env.example` without secrets and document that the foundation page does not require Supabase credentials.
+- Document local setup and the typecheck, lint, and production build commands.
+- Add a branded foundation page using the agreed warm-neutral and lime-accent direction.
 
-### 3. Database, authentication, and tenant isolation — NOT STARTED
+### 3. Database, authentication, and tenant isolation — NEXT
 
 - Add Supabase schema and migrations for shops, membership, loyalty programs, customers, passes, stamp/reward events, appointments, referrals, and verification state as needed.
 - Add role-aware RLS policies and tenant-safe relationships.
